@@ -1,0 +1,76 @@
+.cabecalho {
+  width: 100%;
+  min-height: 88px;
+  padding: 16px max(24px, calc((100vw - 1180px) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid rgba(108, 35, 132, 0.09);
+  box-shadow: 0 8px 30px rgba(76, 35, 91, 0.06);
+  backdrop-filter: blur(14px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.cabecalho .logo {
+  text-decoration: none;
+}
+
+.cabecalho .logo h1 {
+  margin: 0;
+  color: var(--roxo);
+  font-size: clamp(1.35rem, 3vw, 1.85rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.cabecalho .logo h1::before {
+  content: "★";
+  margin-right: 9px;
+  color: var(--rosa);
+  font-size: 0.65em;
+  vertical-align: 12%;
+}
+
+.navegacao {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navegacao a {
+  padding: 10px 16px;
+  border-radius: 999px;
+  color: var(--texto);
+  font-weight: 700;
+  text-decoration: none;
+  transition: 180ms ease;
+}
+
+.navegacao a:hover,
+.navegacao a.active {
+  color: var(--branco);
+  background: var(--roxo);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 680px) {
+  .cabecalho {
+    padding: 14px 16px;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navegacao {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .navegacao a {
+    padding: 8px 11px;
+    font-size: 0.9rem;
+  }
+}
